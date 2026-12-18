@@ -1,0 +1,6 @@
+# Read by the Cloud Build "pack build" step.
+# The builder pinned in the Cloud Build trigger defaults to a Go release that
+# go.dev no longer lists, so name the Go line to build with.
+[[build.env]]
+name = "GOOGLE_GO_VERSION"
+value = "1.26.*"
